@@ -5,6 +5,8 @@ readout. Users register, log in, and submit feedback; the frontend analyzes
 the sentiment of the text client-side (positive/negative/neutral, shown on an
 animated gauge) and stores the raw feedback via the backend.
 
+Live at: https://sentiment-analysis-kappa-black.vercel.app/
+
 ## Structure
 
 ```
